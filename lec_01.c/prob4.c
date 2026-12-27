@@ -10,6 +10,6 @@ int main(){
     scanf("%d",&t);
     
     si=p+(p*r*t)/100;
-    printf("%dRs invested at %d percent rate of interest gives %dRs after %d years",p,r,si,t);
+    printf("%dRs invested at %d%% rate of interest \ngives %dRs after %d years",p,r,si,t);
     return(0);
 }
