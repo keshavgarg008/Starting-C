@@ -29,6 +29,7 @@ int main() {
         if(g==num){
             printf("BINGO!!!\n");
             printf("Number of tries:%d",c);
+            c++;
             break;
         }
         else if (g>num)
